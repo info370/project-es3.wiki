@@ -1,4 +1,4 @@
-**How can we increase the rate of employment for Informatics students at the University of Washington?**  
+**How can we increase the rate of employment for Informatics students at UW?**  
 The goal of this research question is to use data including and relevant to rate of employment for INFO students in order to better understand what methods (career fairs, LinkedIn, info sessions, etc.) are most effective at driving employment. We may iSchool faculty, iSchool students, career advisors, and employers their qualitative opinions on best methods. Once the relevant data has been collected, we may model different methods against employment rates. The choices informed by this research will encompass the type and frequency of events the iSchool hosts. Outcomes are an increase, decrease, or lack of change in the employment rates of Informatics students.
 
 **What's the best way to minimize the damage caused by natural disasters?**  
