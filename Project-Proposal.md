@@ -104,26 +104,57 @@ Team Member Roles
 
 <table>
   <tr>
-    <td>Dec 12/td>
-    <td>Present findings to class</td>
-    <td>Everyone</td>
+    <td>Member/td>
+    <td>Role</td>
+    <td>Responsibilities</td>
   </tr>
   <tr>
-    <td>Dec 12/td>
-    <td>Present findings to class</td>
-    <td>Everyone</td>
+    <td>Emily Zhai</td>
+    <td>Data Analytics & Project Manager</td>
+    <td>Cleaning and filter data; Identify, analyze, and interpret trends or patterns</td>
+  </tr>
+  <tr>
+    <td>Eui Yul Song</td>
+    <td>Data Analytics</td>
+    <td>Interpreting data and analyzing result using statistical techniques</td>
+  </tr>
+  <tr>
+    <td>Sarah Loftis</td>
+    <td>Data Analytics</td>
+    <td>Implementing data analysis, data collection systems</td>
+  </tr>
+  <tr>
+    <td>Sukhman Tiwana</td>
+    <td>Data Analytics & Public Relations</td>
+    <td>Acquiring data from various data sources and maintaining databases</td>
   </tr>
 </table>
 
 Risks and Mitigation Plan
-Risk: Team members may not complete their responsibilities in a timely manner
-Mitigation Plan: team members hold each other accountable for assigned tasks and communicate any delays through slack and messenger
-Risk: The iSchool will not provide us with enough data from their employment survey because of the need for anonymity 
-Mitigation Plan: conduct our own survey 
-Risk: If we have to conduct our own survey, we do not receive a response from a large number of participants 
-Mitigation Plan: post the survey early to allow a long response window 
-Risk: We realize later in the quarter that the data we cleaned and analyzed does not provide us any insight into our problem
-Mitigation Plan: be prepared with our own survey in case the iSchool data is insufficient 
-Risk: There exists potential inconsistency among data we collected
-Mitigation Plan: acknowledge the complexity of the problem we’re addressing and analyze the data to our best ability 
 
+<table>
+  <tr>
+    <td>Risk/td>
+    <td>Mitigation Plan</td>
+  </tr>
+  <tr>
+    <td>Team members may not complete their responsibilities in a timely manner/td>
+    <td>Team members hold each other accountable for assigned tasks and communicate any delays through slack and messenger</td>
+  </tr>
+  <tr>
+    <td>The iSchool will not provide us with enough data from their employment survey because of the need for anonymity</td>
+    <td>Conduct our own survey</td>
+  </tr>
+  <tr>
+    <td>If we have to conduct our own survey, we do not receive a response from a large number of participants</td>
+    <td>Post the survey early to allow a long response window</td>
+  </tr>
+  <tr>
+    <td>We realize later in the quarter that the data we cleaned and analyzed does not provide us any insight into our problem</td>
+    <td>Be prepared with our own survey in case the iSchool data is insufficient </td>
+  </tr>
+  <tr>
+    <td>There exists potential inconsistency among data we collected</td>
+    <td>Acknowledge the complexity of the problem we’re addressing and analyze the data to our best ability/td>
+  </tr>
+</table>
