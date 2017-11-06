@@ -3,8 +3,7 @@ As college students nearing the end of our undergraduate careers, all four membe
 
 We’ve contacted the UW Information School’s (iSchool) Career Advisors with a request for an anonymized dataset, which is collected from the iSchool’s annual employment survey. If gaps in the data emerge as we revise our preliminary questions and formulate new ones, we will conduct our own surveys as necessary. The results of our analysis will inform iSchool administrators on how to allocate resources in a way that best supports students seeking employment. While we hope the iSchool has an intrinsic investment in this issue, it’s worth noting that increasing post graduation employment rates will cyclically increase interest in and funding for the iSchool. Therefore, the iSchool would be interested in our analysis because it would provide insight into systemic problems.
 
-This project will support decisions regarding the effectiveness of the current recruiting process for students to gain an offer in a timely and efficient manner. In addition, it can provide insight into methods for helping students who are stressed during the recruiting process. It would support decisions on what events, programs, and platforms are most effective and which need improvement. It may also point to further steps such as if the iSchool needs to host workshops or classes for students regarding the hiring process to reduce the stress that students experience. 
-<br></br>
+This project will support decisions regarding the effectiveness of the current recruiting process for students to gain an offer in a timely and efficient manner. In addition, it can provide insight into methods for helping students who are stressed during the recruiting process. It would support decisions on what events, programs, and platforms are most effective and which need improvement. It may also point to further steps such as if the iSchool needs to host workshops or classes for students regarding the hiring process to reduce the stress that students experience.  
 
 **Technical Description**  
 Our analysis would be presented to the iSchool through a Shiny app. A data collection challenge we are facing is the Career Advisors do not want to share their raw data because the data is not anonymized. Therefore, depending on how anonymized the data is it may impact our trends and analysis. Another data collection challenge, we face is the size of the sample data because it may be small due to the lack of iSchool students participates. Management challenge we face is that the survey may not be filled by variety of students, which adds biases to our dataset. 
@@ -13,8 +12,7 @@ When conducting analysis, our input is a dataset of employment rate of Informati
 
 The technical skills that the team will learn and use is R and its libraries such as dplyr, ggplot, shiny, and plotly. We will have to gain an understanding of how modeling works and avoid unrealistic conclusions, such as pointing to causation rather than correlation. Another technical skill we will explore is data cleaning for the data we receive. We may need to learn new technologies based on the format or platform we receive the data in. We will have to do research on best practices and conventions for creating surveys to reduce the chances of collecting bias or bad data.
 
-A challenge we will face is the that the iSchool population is fairly small, which could impact our overall conclusion only applying to a subgroup of the iSchool or only the iSchool. The conclusions may not be generalizable to other technical/non-technical majors, colleges, or universities. Another challenge is that the data cleaning process may take majority of our time. Our team may struggle to learn the various libraries in R. We may not receive the data from the iSchool in a format that is useful for our analysis.
-
+A challenge we will face is the that the iSchool population is fairly small, which could impact our overall conclusion only applying to a subgroup of the iSchool or only the iSchool. The conclusions may not be generalizable to other technical/non-technical majors, colleges, or universities. Another challenge is that the data cleaning process may take majority of our time. Our team may struggle to learn the various libraries in R. We may not receive the data from the iSchool in a format that is useful for our analysis.  
 
 **Logistics**
 
@@ -98,7 +96,7 @@ Deadlines
     <td>Present findings to class</td>
     <td>Everyone</td>
   </tr>
-</table>
+</table>  
 
 Team Member Roles
 
@@ -128,7 +126,7 @@ Team Member Roles
     <td>Data Analytics & Public Relations</td>
     <td>Acquiring data from various data sources and maintaining databases</td>
   </tr>
-</table>
+</table>  
 
 Risks and Mitigation Plan
 
