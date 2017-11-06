@@ -27,7 +27,7 @@ Deadlines
     <td>Responsible Members</td>
   </tr>
   <tr>
-    <td colspan="3">Milestone 1: Collecting Datasets</td>
+    <td colspan="3" align="center">**Milestone 1: Collecting Datasets**</td>
   </tr>
   <tr>
     <td>Nov 8</td>
