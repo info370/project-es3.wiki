@@ -20,6 +20,16 @@ A challenge we will face is the that the iSchool population is fairly small, whi
 
 Deadlines
 
+<table>
+  <tr>
+    <td>One</td>
+    <td>Two</td>
+  </tr>
+  <tr>
+    <td colspan="2">Three</td>
+  </tr>
+</table>
+
 | Deadline      | Tasks         | Responsible Members  |
 | ------------- | ------------- | -------------------- |
 |:          Milestone 1: Collecting Datasets          :|
