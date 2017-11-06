@@ -134,7 +134,7 @@ Risks and Mitigation Plan
 
 <table>
   <tr>
-    <td>Risk/td>
+    <td>Risk</td>
     <td>Mitigation Plan</td>
   </tr>
   <tr>
