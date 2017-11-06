@@ -55,7 +55,7 @@ Deadlines
     <td>Sarah</td>
   </tr>
   <tr>
-    <td colspan="3">Milestone 2: Prepare the Dataset</td>
+    <td colspan="3"align="center"><b>Milestone 2: Prepare the Dataset</b></td>
   </tr>
   <tr>
     <td>Nov 24</td>
@@ -73,7 +73,7 @@ Deadlines
     <td>Everyone</td>
   </tr>
   <tr>
-    <td colspan="3">Milestone 3: Model and Analyze Data</td>
+    <td colspan="3" align="center"><b>Milestone 3: Model and Analyze Data</b></td>
   </tr>
   <tr>
     <td>Dec 1</td>
@@ -86,7 +86,7 @@ Deadlines
     <td>Everyone</td>
   </tr>
   <tr>
-    <td colspan="3">Milestone 4: Archive Data</td>
+    <td colspan="3" align="center"><b>Milestone 4: Archive Data</b></td>
   </tr>
   <tr>
     <td>Dec 8</td>
@@ -102,22 +102,18 @@ Deadlines
 
 Team Member Roles
 
-Member
-Role
-Responsibilities
-Emily Zhai
-Data Analytics & Project Manager
-Cleaning and filter data; Identify, analyze, and interpret trends or patterns
-Eui Yul Song
-Data Analytics
-Interpreting data and analyzing result using statistical techniques
-Sarah Loftis
-Data Analytics
-Implementing data analysis, data collection systems
-Sukhman Tiwana
-Data Analytics & Public Relations
-Acquiring data from various data sources and maintaining databases
-
+<table>
+  <tr>
+    <td>Dec 12/td>
+    <td>Present findings to class</td>
+    <td>Everyone</td>
+  </tr>
+  <tr>
+    <td>Dec 12/td>
+    <td>Present findings to class</td>
+    <td>Everyone</td>
+  </tr>
+</table>
 
 Risks and Mitigation Plan
 Risk: Team members may not complete their responsibilities in a timely manner
