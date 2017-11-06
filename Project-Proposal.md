@@ -22,20 +22,83 @@ Deadlines
 
 <table>
   <tr>
-    <td>One</td>
-    <td>Two</td>
+    <td>Deadline</td>
+    <td>Tasks</td>
+    <td>Responsible Members</td>
   </tr>
   <tr>
-    <td colspan="2">Three</td>
+    <td colspan="3">Milestone 1: Collecting Datasets</td>
+  </tr>
+  <tr>
+    <td>Nov 8</td>
+    <td>Create a survey as a backup for not receiving data from the iSchool</td>
+    <td>Sarah</td>
+  </tr>
+  <tr>
+    <td>Nov 8</td>
+    <td>Post the survey on the IUGA page</td>
+    <td>Song</td>
+  </tr>
+  <tr>
+    <td>Nov 8</td>
+    <td>Gain access to the data from iSchool</td>
+    <td>Sukhman</td>
+  </tr>
+  <tr>
+    <td>Nov 12</td>
+    <td>Review the feedback from the professors regarding the proposal</td>
+    <td>Everyone</td>
+  </tr>
+  <tr>
+    <td>Nov 20</td>
+    <td>Shut the survey down and download the data</td>
+    <td>Sarah</td>
+  </tr>
+  <tr>
+    <td colspan="3">Milestone 2: Prepare the Dataset</td>
+  </tr>
+  <tr>
+    <td>Nov 24</td>
+    <td>Clean the dataset</td>
+    <td>Emily</td>
+  </tr>
+  <tr>
+    <td>Nov 28</td>
+    <td>Conduct tests on the data to ensure usability</td>
+    <td>Song</td>
+  </tr>
+  <tr>
+    <td>Nov 28</td>
+    <td>Draw preliminary conclusions from dataset</td>
+    <td>Everyone</td>
+  </tr>
+  <tr>
+    <td colspan="3">Milestone 3: Model and Analyze Data</td>
+  </tr>
+  <tr>
+    <td>Dec 1</td>
+    <td>Fit the data to a model</td>
+    <td>Everyone</td>
+  </tr>
+  <tr>
+    <td>Dec 2</td>
+    <td>Analyze suitability of model and adjust as needed</td>
+    <td>Everyone</td>
+  </tr>
+  <tr>
+    <td colspan="3">Milestone 4: Archive Data</td>
+  </tr>
+  <tr>
+    <td>Dec 8</td>
+    <td>Create a Shiny application archiving results</td>
+    <td>Everyone</td>
+  </tr>
+  <tr>
+    <td>Dec 12/td>
+    <td>Present findings to class</td>
+    <td>Everyone</td>
   </tr>
 </table>
-
-| Deadline      | Tasks         | Responsible Members  |
-| ------------- | ------------- | -------------------- |
-|:          Milestone 1: Collecting Datasets          :|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
 
 Team Member Roles
 
