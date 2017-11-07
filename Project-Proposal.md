@@ -153,6 +153,6 @@ Risks and Mitigation Plan
   </tr>
   <tr>
     <td>There exists potential inconsistency among data we collected</td>
-    <td>Acknowledge the complexity of the problem we’re addressing and analyze the data to our best ability/td>
+    <td>Acknowledge the complexity of the problem we’re addressing and analyze the data to our best ability</td>
   </tr>
 </table>
