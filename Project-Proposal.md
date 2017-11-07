@@ -102,7 +102,7 @@ Team Member Roles
 
 <table>
   <tr>
-    <td>Member/td>
+    <td>Member</td>
     <td>Role</td>
     <td>Responsibilities</td>
   </tr>
