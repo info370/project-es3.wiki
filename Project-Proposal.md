@@ -92,7 +92,7 @@ Deadlines
     <td>Everyone</td>
   </tr>
   <tr>
-    <td>Dec 12/td>
+    <td>Dec 12</td>
     <td>Present findings to class</td>
     <td>Everyone</td>
   </tr>
