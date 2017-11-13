@@ -13,6 +13,7 @@ There are definitely some data collection and management problems we are both cu
 Additionally, our team would like to gain a better understanding of statistical modeling in order to better distinguish between correlated and causally linked variables. We may also need to learn new technologies based on the format or platform we receive the data in and do research on best practices and conventions for creating surveys to reduce the chances of collecting biased or bad data.
 
 **Logistics**
+
 Deadlines
 
 <table>
