@@ -1,4 +1,4 @@
-## Teams’ Feedback
+### Teams’ Feedback
 	
 **The Decision Context**  
 Multiple teams expressed confusion about our decision context because our proposal discussed the potential benefits of various choices for both students and iSchool administrators. We found that our team itself was not aligned on the issue but after meeting, decided that our context should be to inform students’ decisions on how to most effectively use the available resources to search for jobs. We clarified this in our proposal.
@@ -15,7 +15,8 @@ We do agree with #data Plus that we do not have data regarding career fairs or o
 **Representation Within Dataset**  
 Team Name V2 was concerned with the potential quality of data provided by the iSchool: “Our assumption is that not many people fill out [the iSchool graduation career] survey, and that of those that do, most tend to be people who were successful.” Though they admit they are unsure of the validity of those assumptions, they raise a fair point. We do know the assumption that not many people fill out the survey is inaccurate. However, we agree that there may be bias in which students respond to the survey. It is important to acknowledge this in our analysis, and consider any patterns we find in the data that suggest a biased sample. We will be able to address this problem more fully if and when we actually get access to the survey data. In addition, we agree with #data Plus that there is no defined measure for stress. As we are narrowing our scope and finalizing our question we may just end up focusing on something else that does have defined measures. 
 
-## How We Made Decisions
+
+### How We Made Decisions
 
 Some feedback we immediately knew we had to incorporate because it aligned with what we already knew we hadn’t fully addressed and with the feedback Greg gave in class. For instance, many groups noted the trouble of accessing datasets which has been a concern on our radar for a while. Therefore, the need for us to secure backup datasets was a no brainer.
 
