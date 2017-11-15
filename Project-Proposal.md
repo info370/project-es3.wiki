@@ -139,12 +139,12 @@ Additionally, our team would like to gain a better understanding of statistical 
     <td>Mitigation Plan</td>
   </tr>
   <tr>
-    <td>Team members may not complete their responsibilities in a timely manner/td>
+    <td>Team members may not complete their responsibilities in a timely manner</td>
     <td>Team members hold each other accountable for assigned tasks and communicate any delays through slack and messenger.</td>
   </tr>
   <tr>
     <td>If we have to conduct our own survey, we do not receive a response from a large number of participants</td>
-    <td>Post the survey early to allow a long response window</td>
+    <td>Post the survey early and on multiple channels. Take directed action if survey responses remain low mid project.</td>
   </tr>
   <tr>
     <td>We realize later in the quarter that the data we cleaned and analyzed does not provide us any insight into our problem</td>
