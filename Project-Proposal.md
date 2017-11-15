@@ -19,9 +19,9 @@ A challenge we will face is the that the iSchool population is fairly small, whi
 
 <table>
   <tr>
-    <td><b>Deadline</b></td>
-    <td><b>Tasks</b></td>
-    <td><b>Responsible Members</b></td>
+    <th>Deadline</th>
+    <th>Tasks</th>
+    <th>Responsible Members</th>
   </tr>
   <tr>
     <td colspan="3" align="center"><b>Milestone 1: Collecting Datasets</b></td>
@@ -134,8 +134,8 @@ A challenge we will face is the that the iSchool population is fairly small, whi
 
 <table>
   <tr>
-    <td><b>Risk</b></td>
-    <td><b>Mitigation Plan</b></td>
+    <th>Risk</th>
+    <th>Mitigation Plan</th>
   </tr>
   <tr>
     <td>Team members may not complete their responsibilities in a timely manner</td>
