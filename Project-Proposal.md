@@ -1,4 +1,4 @@
-## Project Description
+### Project Description
 As college students nearing the end of our undergraduate careers, all four members of this group understand the pressure that comes with finding entry-level employment. A wide variety of resources are available for University of Washington (UW) iSchool students looking for jobs, including many provided by the iSchool and UW, as well as third party sites like LinkedIn. However, a pilot study we conducted on 26 self-selected participants from the UW iSchool showed that 79.1% still found the job search process to be stressful. Our goal is therefore to illuminate the effectiveness of different job search resources so that students can allocate their time most productively. Our target audience is UW Informatics undergraduate students. The main decision we aim to support for this audience is which job search resources students should use in order to get a job offer. Towards that goal, we will answer three sub questions. First, which job search resource(s) had the highest rate of leading directly to a job offer? Second, which job search resource is used the most, and how often does this resource lead directly to a job offer? Lastly, is there a correlation between which job search resources a student uses and how soon before or after graduation they receive a job offer?    
 
 We contacted iSchool Career Advisors with a request for an anonymized dataset, which is collected from the iSchool’s post graduation survey. They unfortunately denied our request due to privacy issues. We considered using a variety of other sources, such as data from the UW Foster School of Business Career Center and from LinkedIn, but ultimately believe that these datasets will not address the core question our group is interested in: which job search resources are correlated with the highest rates of job offers. Even the original iSchool dataset that we requested wouldn’t satisfactorily address this question. We have found some reports that look at the effectiveness of university career services on a national level, but none that provided a dataset. Additionally, we really are interested in comparing the unique resources available to UW iSchool students, such as iCareers and Husky Jobs, and in order to do this we need data specific to UW. Because of our inability of find a dataset that addresses our decision context, we believe that our proposed research and analysis is novel and will lead to previously unavailable insights. 
@@ -14,9 +14,9 @@ There are definitely some data collection and management problems we are both cu
 
 Additionally, our team would like to gain a better understanding of statistical modeling in order to better distinguish between correlated and causally linked variables. We may also need to learn new technologies based on the format or platform we receive the data in and do research on best practices and conventions for creating surveys to reduce the chances of collecting biased or bad data.  
 
-## Logistics
+### Logistics
 
-### Deadlines
+**Deadlines**  
 
 <table>
   <tr>
@@ -101,7 +101,7 @@ Additionally, our team would like to gain a better understanding of statistical 
   </tr>
 </table>  
 
-### Team Member Roles
+**Team Member Roles**  
 
 <table>
   <tr>
@@ -131,7 +131,7 @@ Additionally, our team would like to gain a better understanding of statistical 
   </tr>
 </table>  
 
-### Risks and Mitigation Plan
+**Risks and Mitigation Plan**  
 
 <table>
   <tr>
