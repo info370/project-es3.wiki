@@ -5,7 +5,7 @@ We’ve contacted the UW Information School’s (iSchool) Career Advisors with a
 
 This project will support decisions regarding the effectiveness of the current recruiting process for students to gain an offer in a timely and efficient manner. In addition, it can provide insight into methods for helping students who are stressed during the recruiting process. It would support decisions on what events, programs, and platforms are most effective and which need improvement. It may also point to further steps such as if the iSchool needs to host workshops or classes for students regarding the hiring process to reduce the stress that students experience.   
 
-## Technical Description
+### Technical Description
 Our analysis would be presented to the iSchool through a Shiny app. A data collection challenge we are facing is the Career Advisors do not want to share their raw data because the data is not anonymized. Therefore, depending on how anonymized the data is it may impact our trends and analysis. Another data collection challenge, we face is the size of the sample data because it may be small due to the lack of iSchool students participates. Management challenge we face is that the survey may not be filled by variety of students, which adds biases to our dataset. 
 
 When conducting analysis, our input is a dataset of employment rate of Informatics student provided by the iSchool career advisors. The output will be the relationship between the different data points and employment, such as a bar graph of employment rate by degree option - Data Science, HCI, IA, Information Assurance and Cybersecurity. Other potential outputs include bar graphs of employment rate by interdisciplinary fields and scatter plots of salary range by interdisciplinary fields. The key relationship we seek to understand is the relationship between job search resources and employment rate - which resources are most effective at helping students find employment? We anticipate that other data points are also relevant to the problem, such as degree option, time spent job searching, and stress experienced while job searching. From this analysis, we expect to draw conclusions about which factors contribute the most to successful job searches by informatics students. With this new understanding, we will be able to provide recommendations to the iSchool about which resources they should emphasize and expand. We will also be able to give recommendations to students about which resources they should be utilizing the most. 
@@ -104,9 +104,9 @@ A challenge we will face is the that the iSchool population is fairly small, whi
 
 <table>
   <tr>
-    <td>Member</td>
-    <td>Role</td>
-    <td>Responsibilities</td>
+    <td><b>Member</b></td>
+    <td><b>Role</b></td>
+    <td><b>Responsibilities</b></td>
   </tr>
   <tr>
     <td>Emily Zhai</td>
@@ -134,8 +134,8 @@ A challenge we will face is the that the iSchool population is fairly small, whi
 
 <table>
   <tr>
-    <td>Risk</td>
-    <td>Mitigation Plan</td>
+    <td><b>Risk</b></td>
+    <td><b>Mitigation Plan</b></td>
   </tr>
   <tr>
     <td>Team members may not complete their responsibilities in a timely manner</td>
