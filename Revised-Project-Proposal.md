@@ -5,7 +5,7 @@ We contacted iSchool Career Advisors with a request for an anonymized dataset, w
 
 Because of these specific requirements for our dataset, our group is collecting data by conducting a survey. The population that we are sampling from is UW Informatics current students and alumni. We have already posted the survey to the UW Informatics Undergraduate Facebook group, which is the same group that we used to conduct our pilot study. Participants will self select into the study, so it is not a random sample. Given that we have limited time to conduct the survey and no funding to incentivize it, we believe that this is still the best sampling method to reach the most participants to ensure that we have enough data. We are also looking into the possibility of sending the survey out to an existing listserve of Informatics students who have opted in to help as research participants. In creating the survey, we attempted to use the best practices we have learned about conducting qualitative research.   
 
-## Technical Description 
+### Technical Description 
 Our analysis will be presented to the iSchool in the form of an R Shiny app. We’ll be using various libraries including dplyr, ggplot, and plotly to perform the actual analysis.
 
 Our input will be a dataset - collated from an original survey - regarding the employment rates and job searching strategies of Informatics students. Our inability to find a relevant, existing dataset is both a testament to the novelty of our research and the driving reason we’ve decided to conduct an original survey. The key relationship we seek to understand is the one between job search resources and employment rate and the graphs we produce will reflect that. The data we will have to inform is graduation date, offer receiving date, and career resources of the students. The types of our survey are twofold: Alumni Employment Survey and Current Student Survey. Alumni Employment Survey will ask “What were your plans for after graduation?”, “What month and year did you graduate?”, “When did you get your offer for a full time position?”, “Was the job search process stressful?”, and “Which career resources led directly to a job offer?”. On the other hand, the example questions of Current Student Survey are “What is your current class standing?”, “What career resources have you used to find a job or internship?”, “Which career resources led directly to a job offer?”, “Are you stressed about finding a job for after graduation?”, and “How many internships or career-related jobs have you had during your time at UW?”. We anticipate that other data points may also be relevant to the problem, such as degree option, time spent job searching, and stress experienced while job searching; we will be sure to control for these factors if necessary. From this analysis, we expect to draw conclusions about which factors contribute the most to successful job searches by informatics students. With this new understanding, we will be able to provide recommendations to iSchool students about which resources they should be prioritizing.
@@ -44,13 +44,13 @@ Additionally, our team would like to gain a better understanding of statistical 
   </tr>
   <tr>
     <td>Nov 16</td>
-    <td>Track number of responses and take action if to few</td>
+    <td>Track number of responses and take action if too few</td>
     <td>Everyone</td>
   </tr>
   <tr>
     <td>Nov 20</td>
     <td>Shut the survey down and download the data</td>
-    <td>Sarah</td>
+    <td>Sukhman</td>
   </tr>
   <tr>
     <td colspan="3"align="center"><b>Milestone 2: Prepare the Dataset</b></td>
