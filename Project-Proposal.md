@@ -104,9 +104,9 @@ A challenge we will face is the that the iSchool population is fairly small, whi
 
 <table>
   <tr>
-    <td><b>Member</b></td>
-    <td><b>Role</b></td>
-    <td><b>Responsibilities</b></td>
+    <th>Member</th>
+    <th>Role</th>
+    <th>Responsibilities</th>
   </tr>
   <tr>
     <td>Emily Zhai</td>
