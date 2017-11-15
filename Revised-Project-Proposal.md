@@ -20,9 +20,9 @@ Additionally, our team would like to gain a better understanding of statistical 
 
 <table>
   <tr>
-    <td>Deadline</td>
-    <td>Tasks</td>
-    <td>Responsible Members</td>
+    <th>Deadline</th>
+    <th>Tasks</th>
+    <th>Responsible Members</th>
   </tr>
   <tr>
     <td colspan="3" align="center"><b>Milestone 1: Collecting Datasets</b></td>
@@ -105,9 +105,9 @@ Additionally, our team would like to gain a better understanding of statistical 
 
 <table>
   <tr>
-    <td>Member</td>
-    <td>Role</td>
-    <td>Responsibilities</td>
+    <th>Member</th>
+    <th>Role</th>
+    <th>Responsibilities</th>
   </tr>
   <tr>
     <td>Emily Zhai</td>
@@ -135,8 +135,8 @@ Additionally, our team would like to gain a better understanding of statistical 
 
 <table>
   <tr>
-    <td>Risk</td>
-    <td>Mitigation Plan</td>
+    <th>Risk</th>
+    <th>Mitigation Plan</th>
   </tr>
   <tr>
     <td>Team members may not complete their responsibilities in a timely manner</td>
