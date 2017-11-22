@@ -9,21 +9,21 @@ Our meeting with Greg helped us further define our project. We specified the goa
 **Meeting notes**
 * Goal criteria
 * Does resource lead directly to a job offer
-** How soon individual gets offer
-** How long activity takes (resources/investment from the person)
-** How stressful activity is
+  * How soon individual gets offer
+  * How long activity takes (resources/investment from the person)
+  * How stressful activity is
 * Confounding/unobserved variables
-** Skills the job seeker has
-*** Resume making
-*** Personability (networking, interviewing)
-*** Domain knowledge
-*** Finding job opportunities
-** Self-efficacy
-** Job seeker’s existing network
-** Demographics
-** Job they want
-** Goals (money vs. want to save the environment/whales)
-** The kinds of jobs one gets from that activity
+  * Skills the job seeker has
+    * Resume making
+    * Personability (networking, interviewing)
+    * Domain knowledge
+    * Finding job opportunities
+  * Self-efficacy
+  * Job seeker’s existing network
+  * Demographics
+  * Job they want
+  * Goals (money vs. want to save the environment/whales)
+  * The kinds of jobs one gets from that activity
 * Outcome variable: most effective (least resistant) path to a job opportunity
 
 Actions items
