@@ -26,7 +26,7 @@ Our meeting with Greg helped us further define our project. We specified the goa
   * The kinds of jobs one gets from that activity
 * Outcome variable: most effective (least resistant) path to a job opportunity
 
-Actions items
+**Actions items**
 1. Revise question/proposal if necessary
 2. Revise survey to include questions about new direction (demographics, time spent, skills, etc.)
 3. Expand sample population to UW in general
