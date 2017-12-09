@@ -6,14 +6,14 @@ In this project, the ES3 team sought out to understand the job search process of
 _Project Manager_  
 ezhai24@uw.edu  
 
-Sarah Loftis  
+**Sarah Loftis**  
 _English Major_  
 srloftis@uw.edu  
 
-Sukhman Tiwana  
+**Sukhman Tiwana**  
 _Public Relations_  
 tiwans@uw.edu  
 
-Eui Yul Song  
+**Eui Yul Song**  
 _Social Outreach_  
 eysong@uw.edu
