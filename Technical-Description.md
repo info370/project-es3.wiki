@@ -45,9 +45,10 @@ Therefore, we changed our focus from analyzing job search stress for Informatics
 In order to increase the responses we added a draw for a $15 Starbucks gift card and posted again on the same Facebook groups and on our 4 team Facebook pages. We ended up receiving 54 responses to the survey, but we only used 53 of the responses. One of the responders said “too many” for a numeric question before we realized we didn’t set answer validation for that question and therefore we decided to remove that response from our dataset.
 
 ### Data Exploration  
-First, we made a scatter plot of number of months spent job searching vs desired employment type to get a sense of any general differences in length between them. Below, job type 1 is internship, job type 2 is part time, and job type 3 is full time.<sup>[1]</sup>
+First, we made a scatter plot of the number of months spent job searching vs desired employment type to get a sense of any general differences in length between them. Below, job type 1 is internship, job type 2 is part-time, and job type 3 is full time.<sup>[1]</sup>
 
-IMAGE HERE
+[[https://github.com/info370/project-es3/blob/master/images/fig1_job-type-v-month.png|alt=octocat]]
+Figure 1: Plot of months by number of students at different types of job<sup>[1]</sup>
 
 The scatter plot shows that internships have the highest concentration of short job searches. However, each job type has searches within the entire range of under two weeks to one year or more. 
 
@@ -55,7 +56,11 @@ In order to analyze the job search resources that offer highest rates of a job, 
 
 Strangely, better major GPA results in more time of getting a job while cumulative GPA has opposite trends. It is not logical to argue that the higher cumulative GPA postpones the duration of job searching. Therefore, we plotted additional GPA graphs with removed values of 0.0.<sup>[2][3]</sup>
 
-IMAGES HERE
+[[https://github.com/info370/project-es3/blob/master/images/fig2_gpa-v-month.png|alt=octocat]]
+Figure 2: Plot of the Cumulative GPA vs. Months<sup>[2]</sup>
+
+[[https://github.com/info370/project-es3/blob/master/images/fig3_major-gpa-v-month.png|alt=octocat]]
+Figure 3: Plot of the Major GPA vs. Months<sup>[3]</sup>
 
 We still see the same trend. One possible explanation is that majors with lower average GPAs also tend to be STEM majors that are associated with lots of job opportunities. For instance, it is much more common to find an English major with a 4.0 in-major GPA than a CSE major with a 4.0 in-major GPA, but most people would still expect CSE majors to find a job more quickly. 
 
@@ -63,28 +68,33 @@ There was a multi-feature problem when we plotted linear regression to find whic
 
 Utilizing glmnet package, we first modeled mean squared error in Lasso with the variables consisting of months of job searching, hours spent on resume, hours spent on a cover letter, number of career fair attendance, number of application, etc.<sup>[4]</sup>
 
-IMAGE HERE
+[[https://github.com/info370/project-es3/blob/master/images/fig4_mse.png|alt=octocat]]
+Figure 4: Plot of the Mean Squared Error<sup>[4]</sup>
 
 The x-axis is log(Lambda) and lambda is an input to the model fitting process. The value on the top is the number of coefficients for the linear model that are not zero. As lambda increases, the lasso removes more and more coefficients by setting them to zero. Also, there are two minima for graph: around log(lambda) of -1.3 with the number of non-zero coefficient 6 and the log(lambda) of 0 with the number of non-zero coefficient 1.
 
 With above interpretation, the model is telling that less number of factors makes better result for success in employment. Therefore, we analyzed the coefficient of lasso model in order to observe the pattern.<sup>[5]</sup>
 
-IMAGE HERE
+[[https://github.com/info370/project-es3/blob/master/images/fig5_coef.png|alt=octocat]]
+Figure 5: Coefficient of lasso model<sup>[5]</sup>
 
-The coefficient of lasso model shows increasing pattern of a number of career fairs student attended, despite decreasing pattern of cumulative GPA and a number of internship. The number of career fairs, cumulative GPA, and the internship are major factors that affect the result of employment. Incorporating the interpretation of the graph[4] and the pattern observed in the coefficient of lasso model[5], we plotted correlation between major factors and months.[6]
+The coefficient of lasso model shows increasing pattern of a number of career fairs student attended, despite decreasing pattern of cumulative GPA and a number of internship. The number of career fairs, cumulative GPA, and the internship are major factors that affect the result of employment. Incorporating the interpretation of the graph<sup>[4]</sup> and the pattern observed in the coefficient of lasso model<sup>[5]</sup>, we plotted correlation between major factors and months.<sup>[6]</sup>
 
-IMAGE HERE
+[[https://github.com/info370/project-es3/blob/master/images/fig6_cum-gpa-v-time.png|alt=octocat]]
+[[https://github.com/info370/project-es3/blob/master/images/fig6_fair-v-time.png|alt=actocat]]
+[[https://github.com/info370/project-es3/blob/master/images/fig6_intern-v-time.png|alt=actocat]]
+Figure 6: Correlation between major factors and months<sup>[6]</sup>
 
 ### Decision Tree
 Our original model approached our question as a classification problem. Respondents were segmented into two groups: those who accepted a job offer in under 3 months of searching, and those who did not. We chose the 3 month cutoff because about half of respondents fell on one side and half on the other.
 
-IMAGE HERE
+[[https://github.com/info370/project-es3/blob/master/images/fig7_og-tree.png|alt=actocat]]
 
 Unfortunately, this model didn't particularly make very much sense. For instance, it suggests if you apply to fewer online job postings but use LinkedIn more, you are more likely to accept a job offer in under 3 months. But logically we expect both factors to be a part of the same strategy - perhaps online-based one - and therefore to be directly as opposed to inversely correlated. In the process of meeting with our mentor, it was brought to our attention that the model might be making confusing suggestions because it was built on data from individuals who could have pursued multiple strategies in their job search.
 
 Our solution was to analyze only individuals who got offers in the first couple months of their job search under the assumption they would have only had the chance to utilize one strategy. We looked for a natural cutoff in the data but found none so four months was chosen arbitrarily. While this method prevents us from analyzing strategies that did not work it allows us to definitively point to the strategies that did work. It didn’t make sense to approach our revised question as a classification problem since all respondents would have fallen in the target group so we approached it as a regression problem instead.
 
-IMAGE HERE
+[[https://github.com/info370/project-es3/blob/master/images/fig8_revise-tree.png|alt=actocat]]
 
 While not every aspect of the revised model makes perfect sense, the model's issues - unlike those in the original model - have more to do with our dataset's small sample size than with the model's design itself.
 
