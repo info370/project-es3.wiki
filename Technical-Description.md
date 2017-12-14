@@ -33,7 +33,7 @@ Then, we asked them to self evaluate their skills by rating on a scale of strong
 Our final set of questions were about their class standing, major, graduation date, gender, physical appearance and gender identity, and race/ethnicity. The demographic questions were static, which would provided a consistent measure for us to compare our dataset.
 
 ### Data Cleaning  
-Because we designed our own survey and enforced our own validation, the data cleaning process was fairly minimal and straightforward. We used excel formulas to break lists of variables into separate columns by leveraging the IF and COUNTIF functions. We also converted all categorical data into binary data. We used dplyr to some of this conversion as well.
+Because we designed our own survey and enforced our own validation, the data cleaning process was fairly minimal and straightforward. We used excel formulas to break lists of variables into separate columns by leveraging the IF and COUNTIF functions. We also converted all categorical data into binary data. We used dplyr to do some of this conversion as well.
 
 ### Methods  
 **Initial Pilot Survey**  
