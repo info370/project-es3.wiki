@@ -81,9 +81,11 @@ Figure 5: Coefficient of lasso model<sup>[5]</sup>
 The coefficient of lasso model shows increasing pattern of a number of career fairs student attended, despite decreasing pattern of cumulative GPA and a number of internship. The number of career fairs, cumulative GPA, and the internship are major factors that affect the result of employment. Incorporating the interpretation of the graph<sup>[4]</sup> and the pattern observed in the coefficient of lasso model<sup>[5]</sup>, we plotted correlation between major factors and months.<sup>[6]</sup>
 
 [[https://github.com/info370/project-es3/blob/master/images/fig6_cum-gpa-v-time.png|alt=octocat]]
-[[https://github.com/info370/project-es3/blob/master/images/fig6_fair-v-time.png|alt=actocat]]
 [[https://github.com/info370/project-es3/blob/master/images/fig6_intern-v-time.png|alt=actocat]]
+[[https://github.com/info370/project-es3/blob/master/images/fig6_fair-v-time.png|alt=actocat]]
 Figure 6: Correlation between major factors and months<sup>[6]</sup>
+
+The graph<sup>[6]</sup> tells us that more attendance at career fairs results in a higher number of months to find employment. This most likely just means that people who are initially unsuccessful at finding a job will continue going to career fairs, not that attending more career fairs actually makes the job search take longer.
 
 ### Decision Tree
 Our original model approached our question as a classification problem. Respondents were segmented into two groups: those who accepted a job offer in under 3 months of searching, and those who did not. We chose the 3 month cutoff because about half of respondents fell on one side and half on the other.
