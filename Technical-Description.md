@@ -29,7 +29,7 @@ We asked about the resources because they change easily. We asked how much did t
 **Skills**  
 Then, we asked them to self evaluate their skills by rating on a scale of strongly disagree to strongly agree for various statements. The statements were how good are you at writing resumes and cover letters, networking, interviews, domain knowledge, and finding opportunities. In addition, how confident are they at their skills of finding a job, which was a scale of 1 being not at all to 5 being very confident. We asked about their cumulative and major GPAs. How many internships have they done that directly related to their target career path.
 
-**Demographics**
+**Demographics**  
 Our final set of questions were about their class standing, major, graduation date, gender, physical appearance and gender identity, and race/ethnicity. The demographic questions were static, which would provided a consistent measure for us to compare our dataset.
 
 ### Data Cleaning  
@@ -48,7 +48,7 @@ In order to increase the responses we added a draw for a $15 Starbucks gift card
 First, we made a scatter plot of the number of months spent job searching vs desired employment type to get a sense of any general differences in length between them. Below, job type 1 is internship, job type 2 is part-time, and job type 3 is full time.<sup>[1]</sup>
 
 [[https://github.com/info370/project-es3/blob/master/images/fig1_job-type-v-month.png|alt=octocat]]
-Figure 1: Plot of months by number of students at different types of job<sup>[1]</sup>
+Figure 1: Plot of months by number of students at different types of job
 
 The scatter plot shows that internships have the highest concentration of short job searches. However, each job type has searches within the entire range of under two weeks to one year or more. 
 
@@ -57,10 +57,10 @@ In order to analyze the job search resources that offer highest rates of a job, 
 Strangely, better major GPA results in more time of getting a job while cumulative GPA has opposite trends. It is not logical to argue that the higher cumulative GPA postpones the duration of job searching. Therefore, we plotted additional GPA graphs with removed values of 0.0.<sup>[2][3]</sup>
 
 [[https://github.com/info370/project-es3/blob/master/images/fig2_gpa-v-month.png|alt=octocat]]
-Figure 2: Plot of the Cumulative GPA vs. Months<sup>[2]</sup>
+Figure 2: Plot of the Cumulative GPA vs. Months
 
 [[https://github.com/info370/project-es3/blob/master/images/fig3_major-gpa-v-month.png|alt=octocat]]
-Figure 3: Plot of the Major GPA vs. Months<sup>[3]</sup>
+Figure 3: Plot of the Major GPA vs. Months
 
 We still see the same trend. One possible explanation is that majors with lower average GPAs also tend to be STEM majors that are associated with lots of job opportunities. For instance, it is much more common to find an English major with a 4.0 in-major GPA than a CSE major with a 4.0 in-major GPA, but most people would still expect CSE majors to find a job more quickly. 
 
@@ -69,21 +69,21 @@ There was a multi-feature problem when we plotted linear regression to find whic
 Utilizing glmnet package, we first modeled mean squared error in Lasso with the variables consisting of months of job searching, hours spent on resume, hours spent on a cover letter, number of career fair attendance, number of application, etc.<sup>[4]</sup>
 
 [[https://github.com/info370/project-es3/blob/master/images/fig4_mse.png|alt=octocat]]
-Figure 4: Plot of the Mean Squared Error<sup>[4]</sup>
+Figure 4: Plot of the Mean Squared Error
 
 The x-axis is log(Lambda) and lambda is an input to the model fitting process. The value on the top is the number of coefficients for the linear model that are not zero. As lambda increases, the lasso removes more and more coefficients by setting them to zero. Also, there are two minima for graph: around log(lambda) of -1.3 with the number of non-zero coefficient 6 and the log(lambda) of 0 with the number of non-zero coefficient 1.
 
 With above interpretation, the model is telling that less number of factors makes better result for success in employment. Therefore, we analyzed the coefficient of lasso model in order to observe the pattern.<sup>[5]</sup>
 
 [[https://github.com/info370/project-es3/blob/master/images/fig5_coef.png|alt=octocat]]
-Figure 5: Coefficient of lasso model<sup>[5]</sup>
+Figure 5: Coefficient of lasso model
 
 The coefficient of lasso model shows increasing pattern of a number of career fairs student attended, despite decreasing pattern of cumulative GPA and a number of internship. The number of career fairs, cumulative GPA, and the internship are major factors that affect the result of employment. Incorporating the interpretation of the graph<sup>[4]</sup> and the pattern observed in the coefficient of lasso model<sup>[5]</sup>, we plotted correlation between major factors and months.<sup>[6]</sup>
 
 [[https://github.com/info370/project-es3/blob/master/images/fig6_cum-gpa-v-time.png|alt=octocat]]
 [[https://github.com/info370/project-es3/blob/master/images/fig6_intern-v-time.png|alt=actocat]]
 [[https://github.com/info370/project-es3/blob/master/images/fig6_fair-v-time.png|alt=actocat]]
-Figure 6: Correlation between major factors and months<sup>[6]</sup>
+Figure 6: Correlation between major factors and months
 
 The graph<sup>[6]</sup> tells us that more attendance at career fairs results in a higher number of months to find employment. This most likely just means that people who are initially unsuccessful at finding a job will continue going to career fairs, not that attending more career fairs actually makes the job search take longer.
 
