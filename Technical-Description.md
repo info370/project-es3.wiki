@@ -1,15 +1,15 @@
-## Target Audience  
+### Target Audience  
 Our target audience is University of Washington students that want to leverage resources and develop skills to find a job more quickly and efficiently. Many students spend a large amount of time using a variety of resources without knowing if this will result in a job.
 
-## Decision Context  
+### Decision Context  
 The purpose of our analysis is to recommend what actions students should take in order to receive a job offer more quickly. Specifically, this includes which resources they should use the most and which skills they should prioritize developing in order to improve their job search process.
 
-## Assumptions  
+### Assumptions  
 Our initial assumptions were focused on Informatics students, but we expanded our audience to the University of Washington because of the lack of responses we got on our pilot survey. Our initial assumption was that the job search process is stressful for most students. We also assumed that most students would like their job searches to be shorter and require less effort. We thought that many students do not have much knowledge about the most effective techniques for job searching.
  
 Once we changed our focus to the University as a whole, we thought that some schools might have a better process, programs, industry network, and preparation in place for students, such as the Business School or the Engineering Schools.
 
-## Dataset
+### Dataset
 The initial datasets that we were considering were iSchool post-graduation employment survey, Foster School of Business Career Center, and Business Fraternity Alpha Kappa Psi. At this stage, we were still deciding what our audience would be and had not changed our audience to the whole University.
 
 In the middle of October, we emailed iSchool Career Advisor, Dean, requesting access to iSchool post-graduation employment survey data, but due to privacy issues we were denied access. Then, Benji asked Andy to gain access to the data, but he was denied access too. 
@@ -32,10 +32,10 @@ Then, we asked them to self evaluate their skills by rating on a scale of strong
 **Demographics**
 Our final set of questions were about their class standing, major, graduation date, gender, physical appearance and gender identity, and race/ethnicity. The demographic questions were static, which would provided a consistent measure for us to compare our dataset.
 
-## Data Cleaning  
+### Data Cleaning  
 Because we designed our own survey and enforced our own validation, the data cleaning process was fairly minimal and straightforward. We used excel formulas to break lists of variables into separate columns by leveraging the IF and COUNTIF functions. We also converted all categorical data into binary data. We used dplyr to some of this conversion as well.
 
-## Methods  
+### Methods  
 **Initial Pilot Survey**  
 Our pilot survey was posted on the UW Informatics Undergraduate Association (IUGA) and UW Women in Informatics (Winfo) Facebook group pages. We received 18 responses for the current Informatics survey and 15 responses for the Informatics Alumni survey, for a total of 33 responses. We realized that the survey had unclear questions and lacked confounding and unobserved variables such as outcomes, skills that the job seeker had, networking skills, self efficacy, and domain knowledge. We were focused on analyzing the stress caused during the job search, but after analyzing the dataset we realized that we could not make any strong conclusions of what was the reason behind the stress.
 
@@ -44,7 +44,7 @@ Therefore, we changed our focus from analyzing job search stress for Informatics
 
 In order to increase the responses we added a draw for a $15 Starbucks gift card and posted again on the same Facebook groups and on our 4 team Facebook pages. We ended up receiving 54 responses to the survey, but we only used 53 of the responses. One of the responders said “too many” for a numeric question before we realized we didn’t set answer validation for that question and therefore we decided to remove that response from our dataset.
 
-## Data Exploration  
+### Data Exploration  
 First, we made a scatter plot of number of months spent job searching vs desired employment type to get a sense of any general differences in length between them. Below, job type 1 is internship, job type 2 is part time, and job type 3 is full time.<sup>[1]</sup>
 
 IMAGE HERE
@@ -75,7 +75,7 @@ The coefficient of lasso model shows increasing pattern of a number of career fa
 
 IMAGE HERE
 
-## Decision Tree
+### Decision Tree
 Our original model approached our question as a classification problem. Respondents were segmented into two groups: those who accepted a job offer in under 3 months of searching, and those who did not. We chose the 3 month cutoff because about half of respondents fell on one side and half on the other.
 
 IMAGE HERE
@@ -88,10 +88,10 @@ IMAGE HERE
 
 While not every aspect of the revised model makes perfect sense, the model's issues - unlike those in the original model - have more to do with our dataset's small sample size than with the model's design itself.
 
-## Limitations 
+### Limitations 
 There are a number of limitations to address in this project. Perhaps most important is the small sample size of the survey. This is due to the short project time span as well as our inability to offer greater incentives that would attract more participants. The participants also self selected into the survey rather than being randomly sampled. Because of the student groups that our project team members had access to, our project has many more responses from informatics majors than from other majors. Additionally, we chose to open the survey to recent graduates as well as current students in an effort to get more responses. This is problematic since the job search processes changes after graduation. Our hope was that the most recent job search for recent graduates would be their search for their first position after graduation, which would have occurred while they were still attending UW. However, we don’t know if this assumption is true. All of these factors mean that our data is not representative of our target population, which is UW undergraduate students. The small sample size also makes it difficult to tell how our findings would change with more data. We have observed some interesting correlations and lack of correlations, but we can’t say for sure if they would become stronger with more data or if they are just a result of noise.   
 
 There are also a number of limitations within the survey design. There are assumptions built into some of  the survey questions, such as the assumption that everyone who is looking for a job will eventually get one even if it takes a really long time. When these assumptions are wrong, it means that some respondents are unable to provide accurate information about their experiences through the survey. Additionally, we don’t have data about which resources were used at different stages throughout the job search process. We also chose to use multiple choice and Likert scale questions to collect a number of the data points. Since we knew it was likely that we would only get a small number of responses, we needed to make sure that essentially all of our data was usable. While these question types reduce bogus answers, they also eliminate responses that would provide more rich data, such as explanations, qualifiers, and alternative answers. We are also assuming that our survey measures the most influential factors in finding a job. While we did expand our range of questions after the pilot survey, there are still a number of factors that can affect job search time such as the number of jobs available, the pool of other applicants, personality, personal appearance, and more that are not measured in our survey.    
 
-## Future Work
+### Future Work
 An essential step in future work would be to run the analysis on a larger dataset. If the correlations still exist within the larger data set, the findings become more meaningful. Other components of future work involve changes to the methodology. One key change is to have participants take a survey at multiple points during a job search. This would provide data about how resources are used at different points in the job search process. Asking people to reflect back to specific points in time gives unreliable responses, so it really is important that the survey be repeated throughout the job search. The survey questions should also be restructured to remove the built in assumptions that we have identified. With more data, this analysis could have a huge impact on the way undergraduate students approach the job search process.   
